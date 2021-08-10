@@ -20,7 +20,7 @@
   
   
 # Introduction
-  TIBCO JasperReports&reg; Server application can run on any Openshift container platform by using jaspersoft-containers scripts.
+  TIBCO JasperReports&reg; Server application should be able to run on any OpenShift container platform by using the scripts under [js-docker](https://github.com/TIBCOSoftware/js-docker/tree/develop).
 
 # Prerequisites
 1. Docker-engine (19.x+) setup with Docker Compose  (3.9+)
@@ -116,7 +116,7 @@ These parameters and values are the same as parameters in K8s/jrs/helm/values.ya
 | autoscaling.minReplicas | Minimum number of pods maintained by autoscaler | 1 |
 | autoscaling.maxReplicas | Maximum number of pods maintained by autoscaler | 4 |
 | autoscaling.targetCPUUtilizationPercentage | Minimum CPU utilization to scale up the application | 50% |
-| autoscaling.targetMemoryUtilizationPercentage | Minimum memory utilization to scale up the TIBCO JasperReports® Server applications | 50% |
+| autoscaling.targetMemoryUtilizationPercentage | Minimum memory utilization to scale up the TIBCO JasperReports® Server applications | null |
 | metrics.enabled | Enables the metrics to display all the metrics | false |
 | kube-prometheus-stack.prometheus-node-exporter.hostRootFsMount |  | false |
 | kube-prometheus-stack.grafana.service.type | Grafana service type  | NodePort |
@@ -178,7 +178,7 @@ These parameters and values are the same as parameters in K8s/jrs/helm/values.ya
  
 
 # Route Configuration
- By default, accessing the application from outside the cluster is disabled. To access the application from outside the Openshift cluster, create a [OpenShift Route's](https://docs.openshift.com/container-platform/4.8/networking/routes/route-configuration.html). 
+ By default, accessing the application from outside the cluster is disabled. To access the application from outside the OpenShift cluster, create a [OpenShift Route's](https://docs.openshift.com/container-platform/4.8/networking/routes/route-configuration.html). 
 * It can be created directly from OpenShift console and select the jasperserver-pro service or 
 * It can also be created from oc command line tool.
 
