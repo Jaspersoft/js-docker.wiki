@@ -131,7 +131,7 @@ These parameters and values are the same as parameters in K8s/jrs/helm/values.ya
 
 # Installing TIBCO JasperReports® Server
 
-1. Go to `jaspersersoft-containers/K8s`, and to update the dependency charts, run `helm dependencies update jrs/helm`.
+1. Go to `js-docker/K8s`, and to update the dependency charts, run `helm dependencies update jrs/helm`.
 2. Update the default_master.properties in `Docker/jrs/resources/default_properties` as needed.
 
    **Note:** Update the dbhost in `Docker/jrs/resources/default-propertes/default_master.properties` with the name
