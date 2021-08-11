@@ -157,13 +157,13 @@ These parameters and values are the same as parameters in K8s/jrs/helm/values.ya
 
 - If Namespace already exists, remove `--create-namespace` parameter.
 
-- Go to `jaspersoft-containers/k8s` and update the jrs/helm/values.yaml, see the [Parameter](#parameters) section for more information.
+- Go to `js-docker/k8s` and update the jrs/helm/values.yaml, see the [Parameter](#parameters) section for more information.
   
 - Set **buildomatic.enabled=true** for repository setup. By default samples are included, if it is not required, set **buildomatic.includeSamples=false**
 
 - Run the below command to install TIBCO JasperReports&reg; Server and repository setup. 
 
-`helm install jrs jrs/helm --namespace jrs --wait --timeout 17m0s`
+`helm install jrs jrs/helm --namespace jrs --wait --timeout 20m0s`
 
 **Note:** If Repository Setup fails in the middle then increase the timeout. 
 
@@ -186,7 +186,7 @@ These parameters and values are the same as parameters in K8s/jrs/helm/values.ya
 * TIBCO JasperReports® Server application requires stickiness, to get the stickiness from the Route, run the below command from the oc command line tool.
 
     `oc annotate route <route-name> annotation:router.openshift.io/cookie_name=JRS_COOKIE`
-* For securing the route see the [Openshift Official docs](https://docs.openshift.com/container-platform/4.8/networking/routes/secured-routes.html). 
+* For securing the route see the [OpenShift Official docs](https://docs.openshift.com/container-platform/4.8/networking/routes/secured-routes.html). 
 
  
 # Troubleshooting
