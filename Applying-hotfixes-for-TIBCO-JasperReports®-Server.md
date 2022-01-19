@@ -1,13 +1,12 @@
-## Steps to add the files
-Follow below steps to add all the files from the cumulative hotfix zip
+## 1. Steps to add the files
+Follow below steps to add all the files from the cumulative hotfix zip.
 1. Download the cumulative hotfix from the support portal
-1. unzip the cumulative hotfix and also zip files under the cumulative hotfix files
-1. Place all the files from js-install.zip  in buildomatic-customizations
-1. Places all the files from jasperserver-pro.zip in jasperserver-customization
-1. Rebuild the docker images
+2. Unzip the cumulative hotfix. Open unzipped folder and unzip jasperserver-pro.zip and js-install.zip files as well.
+3. Place all the files from under ‘js-install’ folder to under ‘<CONTAINER_PATH>/jaspersoft-containers/Docker/jrs/resources/buildomatic-customization/‘
+4. Places all the files from under ‘jasperserver-pro’ folder to under ‘<CONTAINER_PATH>/jaspersoft-containers/Docker/jrs/resources/jasperserver-customization/‘
 
-## Steps to delete the files
-Go to the README.md file for corresponding directory to see if any files are deleted in **Deleted files** section
+## 2. Steps to delete the files
+Go to the README.md file for corresponding directory to see if there are any files to be deleted under **Deleted files** section.
 
 ### For Windows:
 
@@ -17,3 +16,6 @@ Go to the README.md file for corresponding directory to see if any files are del
 ### For Linux
 1. Go to the jasperserver-pro.war directory 
 1. Run zip -d jasperserver-pro.war "files with full path" (for ex: zip -d jasperserver-pro.war ""WEB-INF/lib/log4j-api-2.13.3.jar") 
+
+## 3. Steps to rebuild docker images
+Go to the README.md file under ‘<CONTAINER_PATH>/jaspersoft-containers/Docker/jrs/' and follow steps to build docker images.
