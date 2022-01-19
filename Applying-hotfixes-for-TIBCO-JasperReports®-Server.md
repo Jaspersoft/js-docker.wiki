@@ -18,4 +18,4 @@ Go to the README.md file for corresponding directory to see if there are any fil
 1. Run zip -d jasperserver-pro.war "files with full path" (for ex: zip -d jasperserver-pro.war ""WEB-INF/lib/log4j-api-2.13.3.jar") 
 
 ## 3. Steps to rebuild docker images
-Go to the README.md file under ‘<CONTAINER_PATH>/jaspersoft-containers/Docker/jrs/' and follow steps to build docker images.
+Go to the README.md file under the '[/Docker/jrs/](https://github.com/TIBCOSoftware/js-docker/tree/main/jaspersoft-containers/Docker/jrs)'folder and follow steps to build docker images.
