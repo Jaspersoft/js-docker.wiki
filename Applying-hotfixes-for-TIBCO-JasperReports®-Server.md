@@ -16,4 +16,4 @@ Go to the README.md file for corresponding directory to see if any files are del
 
 ### For Linux
 1. Go to the jasperserver-pro.war directory 
-1. Run zip -d jasperserver-pro.war "<files with full path>" (for ex: zip -d jasperserver-pro.war ""WEB-INF/lib/log4j-api-2.13.3.jar") 
+1. Run zip -d jasperserver-pro.war "files with full path" (for ex: zip -d jasperserver-pro.war ""WEB-INF/lib/log4j-api-2.13.3.jar") 
