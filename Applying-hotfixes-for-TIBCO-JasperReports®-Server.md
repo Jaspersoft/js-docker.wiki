@@ -4,6 +4,7 @@ Follow below steps to add all the files from the cumulative hotfix zip.
 2. Unzip the cumulative hotfix. Open unzipped folder and unzip jasperserver-pro.zip and js-install.zip files as well.
 3. Place all the files from under ‘js-install’ folder to under ‘<CONTAINER_PATH>/jaspersoft-containers/Docker/jrs/resources/buildomatic-customization/‘
 4. Places all the files from under ‘jasperserver-pro’ folder to under ‘<CONTAINER_PATH>/jaspersoft-containers/Docker/jrs/resources/jasperserver-customization/‘
+5. Apply required configuration from Additional Notes section, to enable fixes. If config files are not part of jasperserver-pro.zip, then extract config files from jasperserver-pro.war or from running container (Ex: files like js.config.properties). Place all updated files into '<CONTAINER_PATH>/jaspersoft-containers/Docker/jrs/resources/jasperserver-customization/'
 
 ## 2. Steps to delete the files
 Go to the README.md file for corresponding directory to see if there are any files to be deleted under **Deleted files** section.
